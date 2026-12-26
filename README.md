@@ -1,6 +1,6 @@
 # Simurgh Panel
 
-The web panel for [simurgh-core](../simurgh-core). It covers the identity endpoints: sign-in, users, roles, permissions, and your own account and devices.
+The web panel for [simurgh-core](https://github.com/mahziar110/simurgh-core). It covers the identity endpoints: sign-in, users, roles, permissions, and your own account and devices.
 
 Built with React, TypeScript and Vite.
 
@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173 and sign in. On its first start, simurgh-core creates the user `admin` and prints the password to its console, unless you set `SIMURGH_ADMIN_PASSWORD`.
+Open http://localhost:5173 and sign in. On its first start, simurgh-core creates the user `admin` with the password `simurgh`. Change it after you sign in, or set `SIMURGH_ADMIN_PASSWORD` before the first start.
 
 The panel expects simurgh-core at `http://localhost:8080`. To use another address, copy `.env.example` to `.env` and change it there.
 
